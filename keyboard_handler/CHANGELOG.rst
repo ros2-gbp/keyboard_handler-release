@@ -2,8 +2,10 @@
 Changelog for package keyboard_handler
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-0.6.0 (2026-05-08)
+0.5.2 (2026-12-10)
 ------------------
+* Include ``<exception>`` for ``std::exception_ptr`` (`#62 <https://github.com/ros-tooling/keyboard_handler/issues/62>`_) (`#63 <https://github.com/ros-tooling/keyboard_handler/issues/63>`_)
+* Contributors: Chris Lalancette, Claude Opus 5.5
 
 0.5.1 (2026-04-30)
 ------------------
